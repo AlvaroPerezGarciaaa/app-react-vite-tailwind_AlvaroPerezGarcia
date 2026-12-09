@@ -1,5 +1,18 @@
 @import "tailwindcss";
 
+@font-face {
+    font-family: "PlayfairDisplay";
+    src: url("./assets/fonts/PlayfairDisplay-Regular.ttf") format("ttf");
+    font-style: normal;
+    font-weight: 400, 400;
+}
+
+@font-face {
+    font-family: "PlusJakartaSans";
+    src: url("./assets/fonts/PlusJakartaSans-Regular.ttf") format("ttf");
+    font-style: normal;
+    font-weight: 400, 400;
+}
 
 @theme {
 --color-body-50: hsl(240, 20%, 95%);
@@ -62,23 +75,45 @@
 --color-accent-900: hsl(37, 80%, 10%);
 --color-accent-950: hsl(36, 77%, 5%);
 
+--color-success-50: hsl(95, 85%, 95%);
+--color-success-100: hsl(96, 84%, 90%);
+--color-success-200: hsl(96, 86%, 80%);
+--color-success-300: hsl(96, 86%, 70%);
+--color-success-400: hsl(96, 86%, 60%);
+--color-success-500: hsl(96, 86%, 50%);
+--color-success-600: hsl(96, 86%, 40%);
+--color-success-700: hsl(96, 86%, 30%);
+--color-success-800: hsl(96, 86%, 20%);
+--color-success-900: hsl(96, 84%, 10%);
+--color-success-950: hsl(95, 85%, 5%);
+
+--color-warning-50: hsl(52, 92%, 95%);
+--color-warning-100: hsl(52, 92%, 90%);
+--color-warning-200: hsl(52, 92%, 80%);
+--color-warning-300: hsl(52, 92%, 70%);
+--color-warning-400: hsl(52, 92%, 60%);
+--color-warning-500: hsl(52, 92%, 50%);
+--color-warning-600: hsl(52, 92%, 40%);
+--color-warning-700: hsl(52, 92%, 30%);
+--color-warning-800: hsl(52, 92%, 20%);
+--color-warning-900: hsl(52, 92%, 10%);
+--color-warning-950: hsl(52, 92%, 5%);
+
+--color-error-50: hsl(3, 92%, 95%);
+--color-error-100: hsl(1, 88%, 90%);
+--color-error-200: hsl(2, 90%, 80%);
+--color-error-300: hsl(2, 90%, 70%);
+--color-error-400: hsl(2, 90%, 60%);
+--color-error-500: hsl(2, 90%, 50%);
+--color-error-600: hsl(2, 90%, 40%);
+--color-error-700: hsl(2, 90%, 30%);
+--color-error-800: hsl(2, 90%, 20%);
+--color-error-900: hsl(1, 88%, 10%);
+--color-error-950: hsl(3, 92%, 5%);
 
 --font-heading: 'PlayfairDisplay', serif;
 --font-body: 'PlusJakartaSans', sans-serif;
 
-@font-face {
-    font-family: "PlayfairDisplay";
-    src: url("./fonts/PlayfairDisplay-Regular.ttf") format("ttf");
-    font-style: normal;
-    font-weight: 400, 400;
-}
-
-@font-face {
-    font-family: "PlusJakartaSans";
-    src: url("./fonts/PlusJakartaSans-Regular.ttf") format("ttf");
-    font-style: normal;
-    font-weight: 400, 400;
-}
 
 /* BORDER RADIUS */
 
