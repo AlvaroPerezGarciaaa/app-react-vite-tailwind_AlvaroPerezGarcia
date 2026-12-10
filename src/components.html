@@ -6,37 +6,180 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <title>Componentes Tailwind</title>
-    <link rel="stylesheet" href="index.css">
 
     <style type="text/tailwindcss">
         @font-face {
+            font-family: "PlayfairDisplay";
+            src: url("./assets/fonts/PlayfairDisplay-Regular.ttf") format("ttf");
+            font-style: normal;
+            font-weight: 400;
         }
 
         @font-face {
+            font-family: "PlusJakartaSans";
+            src: url("./assets/fonts/PlusJakartaSans-Regular.ttf") format("ttf");
+            font-style: normal;
+            font-weight: 400;
+        }
+
+        @theme {
+            --color-body-50: hsl(240, 20%, 95%);
+            --color-body-100: hsl(235, 22%, 90%);
+            --color-body-200: hsl(234, 20%, 80%);
+            --color-body-300: hsl(234, 20%, 70%);
+            --color-body-400: hsl(234, 20%, 60%);
+            --color-body-500: hsl(234, 20%, 50%);
+            --color-body-600: hsl(234, 20%, 40%);
+            --color-body-700: hsl(234, 20%, 30%);
+            --color-body-800: hsl(234, 20%, 20%);
+            --color-body-900: hsl(235, 22%, 10%);
+            --color-body-950: hsl(228, 20%, 5%);
+
+            --color-background-50: hsl(210, 15%, 95%);
+            --color-background-100: hsl(207, 18%, 90%);
+            --color-background-200: hsl(210, 18%, 80%);
+            --color-background-300: hsl(209, 18%, 70%);
+            --color-background-400: hsl(210, 17%, 60%);
+            --color-background-500: hsl(211, 17%, 50%);
+            --color-background-600: hsl(210, 17%, 40%);
+            --color-background-700: hsl(211, 18%, 30%);
+            --color-background-800: hsl(210, 18%, 20%);
+            --color-background-900: hsl(213, 18%, 10%);
+            --color-background-950: hsl(210, 15%, 5%);
+
+            --color-primary-50: hsl(11, 68%, 95%);
+            --color-primary-100: hsl(14, 69%, 90%);
+            --color-primary-200: hsl(13, 69%, 80%);
+            --color-primary-300: hsl(13, 69%, 70%);
+            --color-primary-400: hsl(13, 68%, 60%);
+            --color-primary-500: hsl(13, 68%, 50%);
+            --color-primary-600: hsl(13, 68%, 40%);
+            --color-primary-700: hsl(13, 69%, 30%);
+            --color-primary-800: hsl(13, 69%, 20%);
+            --color-primary-900: hsl(14, 69%, 10%);
+            --color-primary-950: hsl(14, 68%, 5%);
+
+            --color-secondary-50: hsl(150, 23%, 95%);
+            --color-secondary-100: hsl(152, 25%, 90%);
+            --color-secondary-200: hsl(150, 24%, 80%);
+            --color-secondary-300: hsl(151, 24%, 70%);
+            --color-secondary-400: hsl(151, 24%, 60%);
+            --color-secondary-500: hsl(151, 24%, 50%);
+            --color-secondary-600: hsl(151, 24%, 40%);
+            --color-secondary-700: hsl(151, 24%, 30%);
+            --color-secondary-800: hsl(150, 24%, 20%);
+            --color-secondary-900: hsl(152, 25%, 10%);
+            --color-secondary-950: hsl(150, 23%, 5%);
+
+            --color-accent-50: hsl(39, 77%, 95%);
+            --color-accent-100: hsl(37, 80%, 90%);
+            --color-accent-200: hsl(37, 78%, 80%);
+            --color-accent-300: hsl(37, 79%, 70%);
+            --color-accent-400: hsl(37, 79%, 60%);
+            --color-accent-500: hsl(37, 79%, 50%);
+            --color-accent-600: hsl(37, 79%, 40%);
+            --color-accent-700: hsl(37, 79%, 30%);
+            --color-accent-800: hsl(37, 78%, 20%);
+            --color-accent-900: hsl(37, 80%, 10%);
+            --color-accent-950: hsl(36, 77%, 5%);
+
+            --color-success-50: hsl(95, 85%, 95%);
+            --color-success-100: hsl(96, 84%, 90%);
+            --color-success-200: hsl(96, 86%, 80%);
+            --color-success-300: hsl(96, 86%, 70%);
+            --color-success-400: hsl(96, 86%, 60%);
+            --color-success-500: hsl(96, 86%, 50%);
+            --color-success-600: hsl(96, 86%, 40%);
+            --color-success-700: hsl(96, 86%, 30%);
+            --color-success-800: hsl(96, 86%, 20%);
+            --color-success-900: hsl(96, 84%, 10%);
+            --color-success-950: hsl(95, 85%, 5%);
+
+            --color-warning-50: hsl(52, 92%, 95%);
+            --color-warning-100: hsl(52, 92%, 90%);
+            --color-warning-200: hsl(52, 92%, 80%);
+            --color-warning-300: hsl(52, 92%, 70%);
+            --color-warning-400: hsl(52, 92%, 60%);
+            --color-warning-500: hsl(52, 92%, 50%);
+            --color-warning-600: hsl(52, 92%, 40%);
+            --color-warning-700: hsl(52, 92%, 30%);
+            --color-warning-800: hsl(52, 92%, 20%);
+            --color-warning-900: hsl(52, 92%, 10%);
+            --color-warning-950: hsl(52, 92%, 5%);
+
+            --color-error-50: hsl(3, 92%, 95%);
+            --color-error-100: hsl(1, 88%, 90%);
+            --color-error-200: hsl(2, 90%, 80%);
+            --color-error-300: hsl(2, 90%, 70%);
+            --color-error-400: hsl(2, 90%, 60%);
+            --color-error-500: hsl(2, 90%, 50%);
+            --color-error-600: hsl(2, 90%, 40%);
+            --color-error-700: hsl(2, 90%, 30%);
+            --color-error-800: hsl(2, 90%, 20%);
+            --color-error-900: hsl(1, 88%, 10%);
+            --color-error-950: hsl(3, 92%, 5%);
+
+            --font-heading: 'PlayfairDisplay', serif;
+            --font-body: 'PlusJakartaSans', sans-serif;
+            --radius-model: 0.8rem;
+            --radius-card: 0.6rem;
+            --spacing-card: 1.5rem;
+            --shadow-card: 0 10px 25px -5px rgb(15 23 42 / 0.00);
         }
     </style>
 </head>
 
 <body>
-    <section>
-        <h1>Botones</h1>
-        
-    <button type="button" class="text-fg-brand bg-neutral-primary border border-brand hover:bg-brand hover:text-white focus:ring-4 focus:ring-brand-subtle font-medium leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none">Brand</button>
-    <button type="button" class="text-body bg-neutral-primary border border-default hover:bg-neutral-secondary-soft hover:text-heading focus:ring-4 focus:ring-neutral-tertiary font-medium leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none">Gray</button>
-    <button type="button" class="text-success bg-neutral-primary border border-success hover:bg-success hover:text-white focus:ring-4 focus:ring-neutral-tertiary font-medium leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none">Success</button>
-    <button type="button" class="text-danger bg-neutral-primary border border-danger hover:bg-danger hover:text-white focus:ring-4 focus:ring-neutral-tertiary font-medium leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none">Danger</button>
-    <button type="button" class="text-warning bg-neutral-primary border border-warning hover:bg-warning hover:text-white focus:ring-4 focus:ring-neutral-tertiary font-medium leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none">Warning</button>
+    <main class="space-y-8 p-4">
+        <section id="productos">
+            <h1>Botones</h1>
+            <div class="flex flex-wrap gap-3">
+                <button type="button" class="text-primary-600 bg-white border border-primary-600 hover:bg-primary-600 hover:text-white focus:ring-4 focus:ring-primary-200 font-medium leading-5 rounded-card text-sm px-4 py-2.5 focus:outline-none">Brand</button>
+                <button type="button" class="text-body-700 bg-white border border-body-300 hover:bg-body-50 hover:text-body-950 focus:ring-4 focus:ring-body-200 font-medium leading-5 rounded-card text-sm px-4 py-2.5 focus:outline-none">Gray</button>
+                <button type="button" class="text-success-600 bg-white border border-success-600 hover:bg-success-600 hover:text-white focus:ring-4 focus:ring-body-200 font-medium leading-5 rounded-card text-sm px-4 py-2.5 focus:outline-none">Success</button>
+                <button type="button" class="text-error-600 bg-white border border-error-600 hover:bg-error-600 hover:text-white focus:ring-4 focus:ring-body-200 font-medium leading-5 rounded-card text-sm px-4 py-2.5 focus:outline-none">Danger</button>
+                <button type="button" class="text-warning-500 bg-white border border-warning-500 hover:bg-warning-500 hover:text-white focus:ring-4 focus:ring-body-200 font-medium leading-5 rounded-card text-sm px-4 py-2.5 focus:outline-none">Warning</button>
+            </div>
+        </section>
 
-    </section>
+        <section id="categorias">
+            <h1>Toast</h1>
+            <div class="flex max-w-lg flex-col gap-3">
+                <div id="toast-info" class="flex items-center gap-3 rounded-card border border-primary-200 bg-primary-50 p-4 shadow-xs" role="status">
+                    <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-white font-bold text-primary-700">i</span>
+                    <div class="flex-1 text-sm text-body-700"><strong class="block text-body-900">Información</strong><span>Tu lista de deseos se ha actualizado.</span></div>
+                    <button type="button" class="rounded p-2 text-body-500 hover:bg-white hover:text-body-950" data-dismiss-target="#toast-info" aria-label="Cerrar">&times;</button>
+                </div>
+                <div id="toast-success" class="flex items-center gap-3 rounded-card border border-success-200 bg-success-50 p-4 shadow-xs" role="status">
+                    <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-white font-bold text-success-700">&#10003;</span>
+                    <div class="flex-1 text-sm text-body-700"><strong class="block text-body-900">Éxito</strong><span>Los cambios se han guardado correctamente.</span></div>
+                    <button type="button" class="rounded p-2 text-body-500 hover:bg-white hover:text-body-950" data-dismiss-target="#toast-success" aria-label="Cerrar">&times;</button>
+                </div>
+                <div id="toast-warning" class="flex items-center gap-3 rounded-card border border-warning-200 bg-warning-50 p-4 shadow-xs" role="alert">
+                    <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-white font-bold text-warning-800">!</span>
+                    <div class="flex-1 text-sm text-body-700"><strong class="block text-body-900">Advertencia</strong><span>Hay campos pendientes. Complétalos antes de continuar.</span></div>
+                    <button type="button" class="rounded p-2 text-body-500 hover:bg-white hover:text-body-950" data-dismiss-target="#toast-warning" aria-label="Cerrar">&times;</button>
+                </div>
+                <div id="toast-error" class="flex items-center gap-3 rounded-card border border-error-200 bg-error-50 p-4 shadow-xs" role="alert">
+                    <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-white font-bold text-error-700">&times;</span>
+                    <div class="flex-1 text-sm text-body-700"><strong class="block text-body-900">Error</strong><span>No se pudo completar la operación.</span></div>
+                    <button type="button" class="rounded p-2 text-body-500 hover:bg-white hover:text-body-950" data-dismiss-target="#toast-error" aria-label="Cerrar">&times;</button>
+                </div>
+            </div>
+        </section>
 
-    <section>
-        <h1>Toast</h1>
-    </section>
-
-    <section>
-        <h1>Badges</h1>
-    </section>
-
+        <section id="ofertas">
+            <h1>Badges</h1>
+            <div class="flex flex-wrap items-center gap-2">
+                <span class="rounded bg-primary-100 px-2 py-1 text-xs font-medium text-primary-800">Brand</span>
+                <span class="rounded bg-body-100 px-2 py-1 text-xs font-medium text-body-800">Gray</span>
+                <span class="rounded bg-success-100 px-2 py-1 text-xs font-medium text-success-800">Success</span>
+                <span class="rounded bg-error-100 px-2 py-1 text-xs font-medium text-error-800">Danger</span>
+                <span class="rounded bg-warning-100 px-2 py-1 text-xs font-medium text-warning-900">Warning</span>
+            </div>
+        </section>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
 </body>
 
 </html>
