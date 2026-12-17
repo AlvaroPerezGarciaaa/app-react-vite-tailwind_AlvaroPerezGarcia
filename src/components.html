@@ -131,13 +131,40 @@
 
 <body>
     <main class="space-y-8 p-4">
+        <section id="navbar" class="space-y-4">
+            <h1>NavBar</h1>
+            <nav class="rounded-card border border-primary-200 bg-white shadow-card" aria-label="Navegación principal">
+                <div class="mx-auto flex max-w-screen-xl flex-wrap items-center justify-between p-4">
+                    <a href="#" class="flex items-center gap-2 text-xl font-semibold text-primary-700">
+                        Mi sitio
+                    </a>
+                    <button data-collapse-toggle="navbar-generica" type="button"
+                        class="inline-flex h-10 w-10 items-center justify-center rounded-card p-2 text-body-700 hover:bg-primary-100 focus:outline-none focus:ring-4 focus:ring-primary-200 md:hidden"
+                        aria-controls="navbar-generica" aria-expanded="false" aria-label="Abrir menú">
+                        <svg class="h-6 w-6" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                            <path stroke="currentColor" stroke-linecap="round" stroke-width="2" d="M5 7h14M5 12h14M5 17h14" />
+                        </svg>
+                    </button>
+                    <div class="hidden w-full md:block md:w-auto" id="navbar-generica">
+                        <ul class="mt-4 flex flex-col gap-1 border-t border-primary-200 pt-3 text-sm font-medium md:mt-0 md:flex-row md:items-center md:gap-6 md:border-0 md:pt-0">
+                            <li><a href="#" class="block rounded px-3 py-2 text-body-700 hover:bg-primary-50 hover:text-primary-700 md:p-0 md:hover:bg-transparent">Inicio</a></li>
+                            <li><a href="#" class="block rounded px-3 py-2 text-body-700 hover:bg-primary-50 hover:text-primary-700 md:p-0 md:hover:bg-transparent">Productos</a></li>
+                            <li><a href="#" class="block rounded px-3 py-2 text-body-700 hover:bg-primary-50 hover:text-primary-700 md:p-0 md:hover:bg-transparent">Categorías</a></li>
+                            <li><a href="#" class="block rounded px-3 py-2 text-body-700 hover:bg-primary-50 hover:text-primary-700 md:p-0 md:hover:bg-transparent">Ofertas</a></li>
+                            <li><a href="#" class="block rounded px-3 py-2 text-body-700 hover:bg-primary-50 hover:text-primary-700 md:p-0 md:hover:bg-transparent">Contacto</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </section>
+
         <section id="productos">
             <h1>Botones</h1>
             <div class="flex flex-wrap gap-3">
-                <button type="button" class="text-primary-600 bg-white border border-primary-600 hover:bg-primary-600 hover:text-white focus:ring-4 focus:ring-primary-200 font-medium leading-5 rounded-card text-sm px-4 py-2.5 focus:outline-none">Brand</button>
-                <button type="button" class="text-body-700 bg-white border border-body-300 hover:bg-body-50 hover:text-body-950 focus:ring-4 focus:ring-body-200 font-medium leading-5 rounded-card text-sm px-4 py-2.5 focus:outline-none">Gray</button>
+                <button type="button" class="text-primary-600 bg-white border border-primary-600 hover:bg-primary-600 hover:text-white focus:ring-4 focus:ring-primary-200 font-medium leading-5 rounded-card text-sm px-4 py-2.5 focus:outline-none">Primary</button>
+                <button type="button" class="text-body-700 bg-white border border-body-300 hover:bg-body-50 hover:text-body-950 focus:ring-4 focus:ring-body-200 font-medium leading-5 rounded-card text-sm px-4 py-2.5 focus:outline-none">Secondary</button>
                 <button type="button" class="text-success-600 bg-white border border-success-600 hover:bg-success-600 hover:text-white focus:ring-4 focus:ring-body-200 font-medium leading-5 rounded-card text-sm px-4 py-2.5 focus:outline-none">Success</button>
-                <button type="button" class="text-error-600 bg-white border border-error-600 hover:bg-error-600 hover:text-white focus:ring-4 focus:ring-body-200 font-medium leading-5 rounded-card text-sm px-4 py-2.5 focus:outline-none">Danger</button>
+                <button type="button" class="text-error-600 bg-white border border-error-600 hover:bg-error-600 hover:text-white focus:ring-4 focus:ring-body-200 font-medium leading-5 rounded-card text-sm px-4 py-2.5 focus:outline-none">Error</button>
                 <button type="button" class="text-warning-500 bg-white border border-warning-500 hover:bg-warning-500 hover:text-white focus:ring-4 focus:ring-body-200 font-medium leading-5 rounded-card text-sm px-4 py-2.5 focus:outline-none">Warning</button>
             </div>
         </section>
@@ -238,6 +265,30 @@
                 </form>
                 <p class="mt-5 text-center text-sm text-body-600">¿No tienes cuenta? <a href="#" class="font-medium text-primary-600 hover:underline">Regístrate</a></p>
             </div>
+        </section>
+
+        <section id="footer" class="space-y-4">
+            <h1>Footer</h1>
+            <footer class="rounded-card border border-primary-200 bg-white text-body-800" aria-label="Pie de página">
+                <div class="mx-auto grid max-w-screen-xl gap-8 px-6 py-8 md:grid-cols-2 md:items-start">
+                    <div>
+                        <a href="#" class="text-xl font-semibold text-primary-700">Mi sitio</a>
+                        <p class="mt-3 max-w-sm text-sm leading-6 text-body-600">Información y recursos para ayudarte a encontrar lo que necesitas.</p>
+                    </div>
+                    <nav aria-label="Enlaces del pie de página">
+                        <h2 class="mb-3 text-sm font-semibold uppercase tracking-wide text-body-900">Enlaces útiles</h2>
+                        <ul class="flex flex-col gap-2 text-sm text-body-700 sm:flex-row sm:flex-wrap sm:gap-x-6">
+                            <li><a href="#" class="hover:text-primary-700 hover:underline">Sobre nosotros</a></li>
+                            <li><a href="#" class="hover:text-primary-700 hover:underline">Ayuda y contacto</a></li>
+                            <li><a href="#" class="hover:text-primary-700 hover:underline">Política de privacidad</a></li>
+                            <li><a href="#" class="hover:text-primary-700 hover:underline">Términos y condiciones</a></li>
+                        </ul>
+                    </nav>
+                    <div class="border-t border-body-200 pt-5 text-sm text-body-600 md:col-span-2">
+                        <p>&copy; 2026 Mi sitio. Todos los derechos reservados.</p>
+                    </div>
+                </div>
+            </footer>
         </section>
     </main>
     <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
